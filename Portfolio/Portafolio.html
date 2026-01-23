@@ -1,89 +1,62 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Antonio Beltrán | Portafolio Desarrollador</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Antonio Beltrán | Portafolio</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    
-    <header class="main-header">
-        <nav class="main-nav">
-            <a href="#inicio">Inicio</a>
-            <a href="#sobre-mi">Sobre Mí</a>
-            <a href="#proyectos">Proyectos</a>
-            <a href="#contacto">Contacto</a>
-        </nav>
-    </header>
+  <header class="main-header">
+    <nav class="main-nav">
+      <a href="#inicio">Inicio</a>
+      <a href="#sobre-mi">Sobre Mí</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="Contacto.html">Contacto</a>
+      <a href="Titulos.html">Títulos</a>
+      <a href="habilidades.html">Habilidades</a>
+    </nav>
+  </header>
 
-    <main>
-        <section id="inicio" class="hero">
-            <h1 class="name">Antonio Beltrán</h1>
-            <h2 class="title">Estudiante de 1ºDAM | Desarrollador Principiante)</h2>
-            <p class="tagline">Deportista y Principios de Programador</p>
+  <main>
+    <section id="inicio" class="hero">
+      <h1 class="name">Antonio Beltrán</h1>
+      <h2 class="title">Estudiante de 1º DAM | Desarrollador en formación</h2>
+      <p class="tagline">Apasionado por el baloncesto y el desarrollo de aplicaciones</p>
+      <div class="hero-buttons">
+        <a href="https://github.com/Perdy14" target="_blank" class="btn btn-social">GitHub</a>
+        <a href="https://www.instagram.com/antonioobm14_/" target="_blank" class="btn btn-social">Instagram</a>
+      </div>
+    </section>
 
-            <nav class="social-links">
-                <a href="https://www.instagram.com/antonioobm14_/" target="_blank">Instagram</a>
-                <a href="https://github.com/Perdy14" target="_blank">Github</a>
-            </nav>
-        </section>
+    <section id="sobre-mi" class="about">
+      <h2>Sobre Mí</h2>
+      <p>
+        Actualmente curso el primer año del Ciclo Formativo de Grado Superior en 
+        Desarrollo de Aplicaciones Multiplataforma (DAM) en el Instituto Delgado Hernández.
+        Tengo formación previa en SMR y he completado la ESO en el IES Alcor.
+      </p>
+      <p class="hobbies">|  Baloncesto &nbsp; | &nbsp;  Programación &nbsp; |</p>
+    </section>
 
-        <section id="sobre-mi" class="about-me">
-            <h2>Sobre Mí y Formación</h2>
-            
-            <article class="bio">
-                <h3>Mi Perfil</h3>
-                <p>Actualmente cursando el primer año del Ciclo Formativo de Grado Superior en Desarrollo de Aplicaciones Multiplataforma (1ºDAM). Buscando aplicar mis conocimientos en desarrollo web y lógica de programación en proyectos desafiantes.</p>
-                <p class="hobbies">Intereses: Baloncesto y desarrollo de aplicaciones.</p>
-            </article>
+    <section id="proyectos" class="projects">
+      <h2>Mis Proyectos</h2>
+      <div class="project-grid">
+        <article class="project-card">
+          <h3>Práctica 1 - Web</h3>
+          <p>Página web básica desarrollada en HTML y CSS durante el módulo de Lenguajes de Marcas.</p>
+          <a href="https://github.com/Perdy14/WEB/blob/main/practica2web.html" target="_blank" class="project-link">Ver código</a>
+        </article>
+        <article class="project-card">
+          <h3>Practica 2 - segunda web</h3>
+          <p>Mi segunda web responsive con HTML, CSS externo y diseño adaptable.</p>
+          <a href="https://github.com/Perdy14/HTML/blob/main/Portfolio/practica2web.html" target="_blank" class="project-link">Ver código</a>
+        </article>
+      </div>
+    </section>
 
-            <article class="education">
-                <h3>Trayectoria Académica</h3>
-                <ul>
-                    <li>Título DAM (Cursando): Instituto Delgado Hernández (Bollullos Par del Condado)</li>
-                    <li>Título SMR: Instituto Delgado Hernández (Bollullos Par del Condado)</li>
-                    <li>Título de ESO: Instituto IES Alcor (Villalba del Alcor)</li>
-                </ul>
-            </article>
-
-            <article class="sports">
-                <h3>Títulos Deportivos</h3>
-                <p>Baloncesto: Nivel 0</p>
-            </article>
-        </section>
-
-        <section id="proyectos" class="portfolio-projects">
-            <h2>Mis Proyectos</h2>
-            <p>Una muestra de algunos de mis trabajos hechos en programación.</p>
-
-            <article class="project-card">
-                <h3>[Nombre del Proyecto 1 - Portfolio</h3>
-                <p>En este proyecto se vera el código de mi Portafolios </p>
-                <nav class="project-links">
-                    <a href="https://github.com/Perdy14/Portfolio-LenMarc.git" target="_blank">Código Fuente (GitHub)</a>
-                </nav>
-            </article>
-
-            <article class="project-card">
-                <h3>[Nombre del Proyecto 2 - WEB2]</h3>
-                <p>Página del código de mi proyecto.</p>
-                <nav class="project-links">
-                    <a href="https://github.com/Perdy14/WEB/blob/main/practica2web.html" target="_blank">Código Fuente (GitHub)</a>
-                </nav>
-            </article>
-            
-            </section>
-
-        <section id="contacto" class="contact-section">
-            <h2>Hablemos</h2>
-            <p>Si tienes alguna oportunidad de colaboración o simplemente quieres saludar, no dudes en contactarme.</p>
-            <a href="antoniibeltran2@gmail.com" class="contact-button">Enviar Email</a>
-        </section>
-
-    </main>
-    <footer class="main-footer">
-        <p>&copy; 2025-26 Antonio Beltrán.</p>
-
+  <footer class="main-footer">
+    <p>&copy; 2025–2026 Antonio Beltrán. Todos los derechos reservados.</p>
+  </footer>
 </body>
 </html>
