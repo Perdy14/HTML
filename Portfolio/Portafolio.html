@@ -3,39 +3,87 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portafolio</title>
+    <title>Antonio Beltrán | Portafolio Desarrollador</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <header>
-        <nav>
-            <a href="#">Inicio</a>
-            <a href="#">Sobre Mí</a>
-            <a href="#">Contacto</a>
+    
+    <header class="main-header">
+        <nav class="main-nav">
+            <a href="#inicio">Inicio</a>
+            <a href="#sobre-mi">Sobre Mí</a>
+            <a href="#proyectos">Proyectos</a>
+            <a href="#contacto">Contacto</a>
         </nav>
     </header>
+
     <main>
-    <section>
-        <h1>Antonio Beltrán</h1>
-        <h2>Deportista</h2>
-        <h3>Estudiante de 1ºDAM</h3>
-        <nav>
-            <a href="https://www.instagram.com/antonioobm14_/">Instagram</a>
-            <a href="https://github.com/Perdy14">Github</a>
-        </nav>
-    </section>
-    <section>
-        <article>
-            <p>
-            <h1>Títulos Obtenidos</h1>
-            <h2>Baloncesto: Nivel 0</h2>
-            <h3>Académicos</h3>
-            <h4>Título de ESO en el instituto IES Alcor (Villalba del Alcor)</h4>
-            <h4>Título de SMR en el instituto Delgado Hernández (Bollullos Par del Condado)</h4>
-            </p>
-        </article>
-    </section>
+        <section id="inicio" class="hero">
+            <h1 class="name">Antonio Beltrán</h1>
+            <h2 class="title">Estudiante de 1ºDAM | Desarrollador Principiante)</h2>
+            <p class="tagline">Deportista y Principios de Programador</p>
+
+            <nav class="social-links">
+                <a href="https://www.instagram.com/antonioobm14_/" target="_blank">Instagram</a>
+                <a href="https://github.com/Perdy14" target="_blank">Github</a>
+            </nav>
+        </section>
+
+        <section id="sobre-mi" class="about-me">
+            <h2>Sobre Mí y Formación</h2>
+            
+            <article class="bio">
+                <h3>Mi Perfil</h3>
+                <p>Actualmente cursando el primer año del Ciclo Formativo de Grado Superior en Desarrollo de Aplicaciones Multiplataforma (1ºDAM). Buscando aplicar mis conocimientos en desarrollo web y lógica de programación en proyectos desafiantes.</p>
+                <p class="hobbies">Intereses: Baloncesto y desarrollo de aplicaciones.</p>
+            </article>
+
+            <article class="education">
+                <h3>Trayectoria Académica</h3>
+                <ul>
+                    <li>Título DAM (Cursando): Instituto Delgado Hernández (Bollullos Par del Condado)</li>
+                    <li>Título SMR: Instituto Delgado Hernández (Bollullos Par del Condado)</li>
+                    <li>Título de ESO: Instituto IES Alcor (Villalba del Alcor)</li>
+                </ul>
+            </article>
+
+            <article class="sports">
+                <h3>Títulos Deportivos</h3>
+                <p>Baloncesto: Nivel 0</p>
+            </article>
+        </section>
+
+        <section id="proyectos" class="portfolio-projects">
+            <h2>Mis Proyectos</h2>
+            <p>Una muestra de algunos de mis trabajos hechos en programación.</p>
+
+            <article class="project-card">
+                <h3>[Nombre del Proyecto 1 - Portfolio</h3>
+                <p>En este proyecto se vera el código de mi Portafolios </p>
+                <nav class="project-links">
+                    <a href="https://github.com/Perdy14/Portfolio-LenMarc.git" target="_blank">Código Fuente (GitHub)</a>
+                </nav>
+            </article>
+
+            <article class="project-card">
+                <h3>[Nombre del Proyecto 2 - WEB2]</h3>
+                <p>Página del código de mi proyecto.</p>
+                <nav class="project-links">
+                    <a href="https://github.com/Perdy14/WEB/blob/main/practica2web.html" target="_blank">Código Fuente (GitHub)</a>
+                </nav>
+            </article>
+            
+            </section>
+
+        <section id="contacto" class="contact-section">
+            <h2>Hablemos</h2>
+            <p>Si tienes alguna oportunidad de colaboración o simplemente quieres saludar, no dudes en contactarme.</p>
+            <a href="antoniibeltran2@gmail.com" class="contact-button">Enviar Email</a>
+        </section>
+
     </main>
-    <footer>
-    </footer>
+    <footer class="main-footer">
+        <p>&copy; 2025-26 Antonio Beltrán.</p>
+
 </body>
 </html>
